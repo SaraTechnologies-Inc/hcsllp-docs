@@ -1,0 +1,51 @@
+---
+title: About
+description: Learn what the Accounts Receivable (AR) Management System is, why it was built, and how it helps automate receivable analysis and tracking.
+---
+
+# 💼 About the AR Management System
+
+The **Accounts Receivable (AR) Management System** is a web-based platform built to simplify and automate the financial process of tracking, analyzing, and managing receivables for organizations.
+
+This project integrates accounting operations with real-time analytics, helping finance teams **reduce outstanding invoices**, **identify risk**, and **improve cash flow visibility**.
+
+---
+
+## 🎯 Purpose
+
+Traditional receivable analysis is often manual, repetitive, and prone to human error.  
+The AR Agent automates this workflow, making it faster and more transparent.
+
+It is designed to:
+- Streamline **invoice management** and **customer payment tracking**
+- Provide real-time **aging analysis** and **credit risk insights**
+- Facilitate data-driven financial decisions
+- Minimize delays in cash collection
+
+---
+
+## 🧩 Key Objectives
+
+- 📊 Centralize AR data across customers, invoices, and payments  
+- ⚙️ Automate reconciliation with accounting ledgers (GL/TB)  
+- 🧠 Provide visual insights into overdue balances and risk exposure  
+- 🔍 Enable audit-ready reporting and transparency  
+- 🔒 Ensure secure and structured data storage using **MongoDB**
+
+---
+
+## 🧱 Technology Overview
+
+| Layer | Technology | Description |
+|-------|-------------|-------------|
+| **Backend** | Flask (Python) | Handles routes, logic, and API endpoints |
+| **Frontend** | HTML, CSS, JavaScript | Builds responsive user interface |
+| **Database** | MongoDB | Stores all receivable and customer data |
+| **Reports** | CSV, Excel, PDF | Export analysis and summaries |
+| **Hosting (optional)** | Render / Heroku / AWS | Deployment and scalability |
+
+---
+
+## 🔄 System Architecture
+
+<pre> ```mermaid graph TD A["User Interface (HTML/CSS)"] --> B["Flask Server"] B --> C["Business Logic Layer"] C --> D["MongoDB Database"] B --> E["Reporting Engine"] E --> F["Export CSV / Excel / PDF"] D --> G["Dashboard Visualization"] ``` </pre>
