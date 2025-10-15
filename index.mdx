@@ -1,97 +1,79 @@
 ---
-title: "Introduction"
-description: "Welcome to Vachi documentation"
+title: Accounts Receivable Management System
+description: Documentation for the AR Management System built using Flask, HTML/CSS, and MongoDB.
 ---
 
-## Setting up
+# 🧾 Accounts Receivable Management System
 
-Get your documentation site up and running in minutes.
+A full-stack web application designed to automate and streamline **Accounts Receivable (AR)** operations — from invoice management to risk analysis and payment tracking.
 
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
+---
 
-## Make it yours
+## 🚀 Overview
 
-Design a docs site that looks great and empowers your users.
+The **AR Management System** helps organizations manage, track, and analyze their receivables efficiently.  
+It provides real-time visibility into outstanding invoices, overdue payments, and collection performance.
 
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
-  </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
-  </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
-  </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
-  </Card>
-</Columns>
+### 🧩 Key Features
 
-## Create beautiful pages
+- Create and manage invoices  
+- Add and manage customer records  
+- Record and track payments  
+- Analyze AR aging and risk  
+- View payment trends and metrics  
+- Export financial reports  
 
-Everything you need to create world-class documentation.
+---
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+## ⚙️ Technology Stack
 
-## Need inspiration?
+| Component | Technology |
+|------------|-------------|
+| Backend | Flask (Python) |
+| Frontend | HTML5, CSS3, JavaScript |
+| Database | MongoDB |
+| Server | Flask Development Server |
+| Reporting | CSV / Excel / PDF export |
+| Authentication | Flask-Login (optional) |
 
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+---
+
+## 🧠 SOP (Standard Operating Procedure)
+
+### Step 1 – Extract AR Balances
+Retrieve the accounts receivable balances from the **General Ledger (GL)** or **Trial Balance (TB)** for the current fiscal year.
+
+### Step 2 – Analyze Aging Report
+- Obtain the latest AR Aging Report  
+- Reconcile against GL/TB  
+- Identify overdue or delinquent accounts  
+- Assess credit terms and customer payment history
+
+### Step 3 – Compare Balances
+Compare balances from GL/TB with the client’s AR Aging report.  
+Investigate discrepancies and ensure reconciliation.
+
+### Step 4 – Subsequent Test Work
+Confirm if payments were received post year-end by tracing them to subsequent bank statements.
+
+### Step 5 – Confirm Outstanding Balances
+- Request confirmation for balances > 1 year  
+- Evaluate if overdue items are justifiable or require write-offs  
+- Review policies for handling doubtful accounts and bad debts  
+
+---
+
+## 🖥️ System Architecture
+
+### 🔄 Process Flow
+```mermaid
+graph TD
+A[User Login] --> B[Dashboard]
+B --> C[Create Invoice]
+B --> D[Add Customer]
+B --> E[Record Payment]
+C --> F[Store Data in MongoDB]
+D --> F
+E --> F
+F --> G[Dashboard Updates Metrics]
+G --> H[Generate Reports]
